@@ -1,3 +1,7 @@
+Beta 2.2
+* Added Chinese localization by SummonHIM
+* Fixed stop all bots crash
+
 Beta 2.1
 * Attempt at fixing crimespree crash
 * Fixed sentry guns crashing by ClaytonAstrom 
