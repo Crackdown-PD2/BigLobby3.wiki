@@ -1,3 +1,6 @@
+Beta 2.3
+* Attempt at fixing Update 200 crash
+
 Beta 2.2
 * Added Chinese localization by SummonHIM
 * Fixed stop all bots crash
