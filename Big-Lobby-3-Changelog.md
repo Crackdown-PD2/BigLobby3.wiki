@@ -1,3 +1,7 @@
+Beta 2.4
+* Fixed groupaistatebase crash
+* Fixed the first 3 bots not auto moving when a heist goes loud
+
 Beta 2.3
 * Attempt at fixing Update 200 crash
 
