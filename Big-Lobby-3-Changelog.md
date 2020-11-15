@@ -1,3 +1,6 @@
+Beta 2.4.1
+* Fixed AI stop command not working
+
 Beta 2.4
 * Fixed groupaistatebase crash
 * Fixed the first 3 bots not auto moving when a heist goes loud
