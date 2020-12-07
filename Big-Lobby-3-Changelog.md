@@ -1,3 +1,6 @@
+Beta 2.4.2
+* Attempt at fixing issues
+
 Beta 2.4.1
 * Fixed AI stop command not working
 
