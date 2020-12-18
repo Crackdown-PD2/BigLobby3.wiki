@@ -1,3 +1,10 @@
+Beta 2.5
+* Reset settings
+* Fixed settings not saving 
+* Fixed crashes related to settings
+* Fixed moneytweakdata crash
+* Limited max bots to 21 and players to 22
+
 Beta 2.4.2
 * Attempt at fixing issues
 
