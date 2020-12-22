@@ -1,3 +1,5 @@
+Beta 2.6.1
+* Attempt at fixing missionbriefinggui crash
 Beta 2.6
 * Added BL2HUD compatibility
 * Fixed WolfHUD compatibility
