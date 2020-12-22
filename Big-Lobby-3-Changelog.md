@@ -1,6 +1,7 @@
 Beta 2.6
 * Added BL2HUD compatibility
 * Fixed WolfHUD compatibility
+
 Beta 2.5
 * Reset settings
 * Fixed settings not saving 
