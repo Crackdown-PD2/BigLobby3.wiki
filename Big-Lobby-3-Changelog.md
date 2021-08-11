@@ -1,3 +1,6 @@
+Beta 2.6.2
+* Removed old code causing a crash with the more bots setting
+
 Beta 2.6.1
 * Attempt at fixing missionbriefinggui crash
 
