@@ -1,3 +1,6 @@
+Beta 2.6.3
+* Attempt at fixing GroupAIStateBase crash
+
 Beta 2.6.2
 * Removed old code causing a crash with the more bots setting enabled
 
