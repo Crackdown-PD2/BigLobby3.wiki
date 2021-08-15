@@ -1,3 +1,6 @@
+Beta 2.6.4
+* Should fix GroupAIStateBase crash
+
 Beta 2.6.3
 * Attempt at fixing GroupAIStateBase crash
 
