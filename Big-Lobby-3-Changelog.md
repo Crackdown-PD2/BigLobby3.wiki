@@ -1,3 +1,6 @@
+Beta 2.6.5
+* Disabled auto bots stay in place option
+
 Beta 2.6.4
 * Should fix GroupAIStateBase crash
 
