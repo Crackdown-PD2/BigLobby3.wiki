@@ -1,5 +1,5 @@
 Beta 2.6.5
-* Disabled auto bots stay in place option
+* Disabled auto bots stay in place option (You can still use the keybinds to stop or release bots in stealth)
 
 Beta 2.6.4
 * Should fix GroupAIStateBase crash
