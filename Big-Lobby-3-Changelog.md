@@ -1,3 +1,6 @@
+Beta 2.6.6
+* May fix lobby menu crash
+
 Beta 2.6.5
 * Disabled auto bots stay in place option (You can still use the keybinds to stop or release bots in stealth)
 
