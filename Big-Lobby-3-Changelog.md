@@ -1,3 +1,6 @@
+Beta 2.6.7
+* Generate peer colors with equal steps between hues to get more distinct colors by Hoppip
+
 Beta 2.6.6
 * May fix lobby menu crash
 
