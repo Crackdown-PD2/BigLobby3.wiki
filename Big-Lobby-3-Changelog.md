@@ -1,3 +1,7 @@
+Beta 2.6.8
+* Updated networking to support update 237 by bryan888555qaz
+* Updated matchmaking key
+
 Beta 2.6.7
 * Generate peer colors with equal steps between hues to get more distinct colors by Hoppip
 
