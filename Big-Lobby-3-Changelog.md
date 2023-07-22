@@ -1,3 +1,7 @@
+Beta 2.7.0
+* Updated network tweaks to match the latest values
+* Disabled achievements when using the Epic version
+
 Beta 2.6.8
 * Updated networking to support update 237 by bryan888555qaz
 * Updated matchmaking key
