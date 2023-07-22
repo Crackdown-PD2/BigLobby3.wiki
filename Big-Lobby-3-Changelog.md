@@ -1,3 +1,6 @@
+Beta 2.7.1
+* Updated the host and lobby states lua
+
 Beta 2.7.0
 * Updated network tweaks to match Update 238.3
 * Disabled achievements when using the Epic version
