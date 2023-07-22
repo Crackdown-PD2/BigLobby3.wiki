@@ -1,3 +1,6 @@
+Beta 2.7.2
+* Fixed missing variable in network tweak
+
 Beta 2.7.1
 * Updated the host and lobby states code
 
