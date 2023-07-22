@@ -1,5 +1,5 @@
 Beta 2.7.1
-* Updated the host and lobby states lua
+* Updated the host and lobby states code
 
 Beta 2.7.0
 * Updated network tweaks to match Update 238.3
