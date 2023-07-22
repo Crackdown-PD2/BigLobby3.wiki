@@ -1,5 +1,5 @@
 Beta 2.7.0
-* Updated network tweaks to match the latest values
+* Updated network tweaks to match the Update 238.3
 * Disabled achievements when using the Epic version
 
 Beta 2.6.8
