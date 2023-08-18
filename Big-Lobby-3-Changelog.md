@@ -1,3 +1,6 @@
+Beta 2.7.3
+* Updated for Update 239
+
 Beta 2.7.2
 * Fixed missing variable in network tweak
 
