@@ -1,3 +1,6 @@
+Beta 2.7.4
+* Attempt at fixing sender as a number value
+
 Beta 2.7.3
 * Updated for Update 239
 
