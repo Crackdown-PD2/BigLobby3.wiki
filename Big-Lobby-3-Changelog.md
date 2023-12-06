@@ -1,3 +1,8 @@
+Beta 2.7.5
+* Fixed sender crash by NickolasFleim
+* Added Russian localization by NickolasFleim
+* Fixed clients not been able to connect to hosts
+
 Beta 2.7.4
 * Attempt at fixing sender as a number value
 
