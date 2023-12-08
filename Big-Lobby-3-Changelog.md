@@ -1,3 +1,6 @@
+Beta 2.7.6
+* Fixed Russian and Chinese localization not been loaded by NickolasFleim
+
 Beta 2.7.5
 * Fixed sender crash by NickolasFleim
 * Added Russian localization by NickolasFleim
